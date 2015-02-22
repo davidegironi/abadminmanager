@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3A2609D8-95D4-4CE6-95B3-CE3AF01BA818}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AB.AdminManager</RootNamespace>
+    <AssemblyName>ABAdminManager</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>ico_mgr.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ABDataConcurrencyHelper, Version=1.0.18024.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABDataConcurrencyHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="ABDataConcurrencyHelperManager, Version=1.0.18110.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABDataConcurrencyHelperManager\ABDataConcurrencyHelperManager.exe</HintPath>
+    </Reference>
+    <Reference Include="ABDataLoggedModel, Version=1.0.18024.7, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABDataLoggedModel.dll</HintPath>
+    </Reference>
+    <Reference Include="ABDataModel, Version=1.0.18024.7, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABDataModel.dll</HintPath>
+    </Reference>
+    <Reference Include="ABLicense, Version=1.0.18017.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABLicense.dll</HintPath>
+    </Reference>
+    <Reference Include="ABLicenseCheck, Version=1.0.18110.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABLicenseCheck\ABLicenseCheck.exe</HintPath>
+    </Reference>
+    <Reference Include="ABLicenseShowMachineHash, Version=1.0.18031.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABLicenseShowMachineHash\ABLicenseShowMachineHash.exe</HintPath>
+    </Reference>
+    <Reference Include="ABLoggerEvents, Version=1.0.18022.19, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABLoggerEvents.dll</HintPath>
+    </Reference>
+    <Reference Include="ABLoggerManager, Version=1.0.18110.19, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABLoggerManager\ABLoggerManager.exe</HintPath>
+    </Reference>
+    <Reference Include="ABLoggerSQL, Version=1.0.18022.19, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABLoggerSQL.dll</HintPath>
+    </Reference>
+    <Reference Include="ABLoggerSQLEntity, Version=1.0.18022.19, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABLoggerSQLEntity.dll</HintPath>
+    </Reference>
+    <Reference Include="ABPermissionsClient, Version=1.1.18017.5, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABPermissionsClient.dll</HintPath>
+    </Reference>
+    <Reference Include="ABPermissionsManager, Version=1.1.18110.5, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABPermissionsManager\ABPermissionsManager.exe</HintPath>
+    </Reference>
+    <Reference Include="ABPermissionsModel, Version=1.1.18110.5, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABPermissionsManager\ABPermissionsModel.dll</HintPath>
+    </Reference>
+    <Reference Include="ABPermissionsUI, Version=1.1.18110.5, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABPermissionsManager\ABPermissionsUI.dll</HintPath>
+    </Reference>
+    <Reference Include="ABSettingsClient, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABSettingsClient.dll</HintPath>
+    </Reference>
+    <Reference Include="ABSettingsManager, Version=1.0.18110.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABSettingsManager\ABSettingsManager.exe</HintPath>
+    </Reference>
+    <Reference Include="ABSettingsModel, Version=1.0.18110.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABSettingsManager\ABSettingsModel.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUIGHF, Version=1.0.18110.8, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\ABUIGHF.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUsersGroupsManager, Version=1.1.18110.5, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersGroupsManager\ABUsersGroupsManager.exe</HintPath>
+    </Reference>
+    <Reference Include="ABUsersGroupsModel, Version=1.1.18110.5, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersGroupsManager\ABUsersGroupsModel.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUsersGroupsModelExtCall_PM1, Version=1.1.18018.5, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersGroupsManager\ABUsersGroupsModelExtCall_PM1.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUsersGroupsModelExtCall_SM1, Version=1.0.18102.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersGroupsManager\ABUsersGroupsModelExtCall_SM1.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUsersGroupsModelExtCall_UPLDAPM1, Version=1.1.18018.3, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersGroupsManager\ABUsersGroupsModelExtCall_UPLDAPM1.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUsersGroupsModelExtCall_UPM1, Version=1.0.18109.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersGroupsManager\ABUsersGroupsModelExtCall_UPM1.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUsersPassManager, Version=1.0.18110.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersPassManager\ABUsersPassManager.exe</HintPath>
+    </Reference>
+    <Reference Include="ABUsersPassModel, Version=1.0.18110.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersPassManager\ABUsersPassModel.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUsersPermissionsLDAPManager, Version=1.1.18110.4, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersPermissionsLDAPManager\ABUsersPermissionsLDAPManager.exe</HintPath>
+    </Reference>
+    <Reference Include="ABUsersPermissionsLDAPModel, Version=1.1.18110.4, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersPermissionsLDAPManager\ABUsersPermissionsLDAPModel.dll</HintPath>
+    </Reference>
+    <Reference Include="ABUtilsUI, Version=1.0.17105.16, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUsersGroupsManager\ABUtilsUI.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="IABUserLogin, Version=1.0.18109.3, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\IABUserLogin.dll</HintPath>
+    </Reference>
+    <Reference Include="MongoDB.Bson, Version=1.8.3.9, Culture=neutral, PublicKeyToken=f686731cfb9cc103, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\MongoDB.Bson.dll</HintPath>
+    </Reference>
+    <Reference Include="MongoDB.Driver, Version=1.8.3.9, Culture=neutral, PublicKeyToken=f686731cfb9cc103, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Ext\ABUIGHF\MongoDB.Driver.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ABAppConfig.cs" />
+    <Compile Include="FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helpers\RunTimeLoadForm.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="..\packages\Ext\ABDataConcurrencyHelperManager\ABDataConcurrencyHelperManager.exe.config">
+      <Link>ABDataConcurrencyHelperManager.exe.config</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="..\packages\Ext\ABLicenseCheck\ABLicenseCheck.exe.config">
+      <Link>ABLicenseCheck.exe.config</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="..\packages\Ext\ABLoggerManager\ABLoggerManager.exe.config">
+      <Link>ABLoggerManager.exe.config</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="..\packages\Ext\ABPermissionsManager\ABPermissionsManager.exe.config">
+      <Link>ABPermissionsManager.exe.config</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="..\packages\Ext\ABSettingsManager\ABSettingsManager.exe.config">
+      <Link>ABSettingsManager.exe.config</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="..\packages\Ext\ABUsersGroupsManager\ABUsersGroupsManager.exe.config">
+      <Link>ABUsersGroupsManager.exe.config</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="..\packages\Ext\ABUsersPassManager\ABUsersPassManager.exe.config">
+      <Link>ABUsersPassManager.exe.config</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="..\packages\Ext\ABUsersPermissionsLDAPManager\ABUsersPermissionsLDAPManager.exe.config">
+      <Link>ABUsersPermissionsLDAPManager.exe.config</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="App.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\packages\Ext\ABUserLoginLDAP\ABUserLoginLDAP.dll">
+      <Link>ABUserLoginLDAP.dll</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\packages\Ext\ABUserLoginPass\ABUserLoginPass.dll">
+      <Link>ABUserLoginPass.dll</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ico_mgr.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>for /F "tokens=1* delims=" %25%25f in ('type "$(ProjectDir)..\..\ABUserLoginPack\ABUserLoginPack\$(OutDir)\ABUserLogin.txt"') do xcopy "$(ProjectDir)..\..\ABUserLoginPack\ABUserLoginPack\$(OutDir)%25%25f" "$(TargetDir)" /i /y</PostBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
