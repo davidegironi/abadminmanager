@@ -9,7 +9,6 @@ using System;
 using System.Configuration;
 using System.IO;
 using AB.UI.GHF;
-using AB.Utils.Configuration;
 
 namespace AB.AdminManager
 {

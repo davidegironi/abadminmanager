@@ -20,7 +20,7 @@ namespace AB.AdminManager
             new ABUIGHFApplication.ABUIGHFApplicationConfig
             {
                 licenseLevel = ABUIGHFApplication.ABUIGHFApplicationConfig.LicenseLevel.Disabled,
-                permissionsLevel = ABUIGHFApplication.ABUIGHFApplicationConfig.PermissionsLevel.Disabled,
+                permissionsLevel = ABUIGHFApplication.ABUIGHFApplicationConfig.PermissionsLevel.FormTab,
                 permissionsConnectionString = ConfigurationManager.AppSettings["permissionsConnectionString"],
                 isSettingsEnabled = false,
                 settingsConnectionString = ConfigurationManager.AppSettings["settingsConnectionString"],
