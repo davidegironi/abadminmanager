@@ -5,12 +5,12 @@
 // Please refer to LICENSE file for licensing information.
 #endregion
 
+using AB.Utils.Configuration;
 using System;
 using System.IO;
 using System.Linq;
 using System.Reflection;
 using System.Windows.Forms;
-using AB.Utils.Configuration;
 
 namespace AB.AdminManager.Helpers
 {

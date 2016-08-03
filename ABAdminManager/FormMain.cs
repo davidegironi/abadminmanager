@@ -5,10 +5,9 @@
 // Please refer to LICENSE file for licensing information.
 #endregion
 
+using AB.UI.GHF;
 using System;
 using System.Configuration;
-using System.IO;
-using AB.UI.GHF;
 
 namespace AB.AdminManager
 {
@@ -119,7 +118,7 @@ namespace AB.AdminManager
         {
             CloseAllForms(this);
         }
-        
+
         private void loggerEventsToolStripMenuItem_Click(object sender, EventArgs e)
         {
             ShowForm(this, typeof(AB.Logger.Manager.FormEventsView));
