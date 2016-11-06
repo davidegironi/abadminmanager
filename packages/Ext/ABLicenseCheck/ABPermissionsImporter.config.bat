@@ -1,7 +1,7 @@
 @echo off
 
-set dbnamepermissions=abs_ugp
-set dbnameusersgroups=abs_ugp
+set dbnamepermissions=abs_usermanager
+set dbnameusersgroups=abs_usermanager
 set dbhostname=absql01d
 set dbusername=sa
 set dbpassword=123456
