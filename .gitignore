@@ -197,3 +197,9 @@ _DevTools/TestResult.xml
 
 # App.config
 App.*.config
+
+# Others
+packages/Ext/*/ABPermissionsImportBuilder.bat
+packages/Ext/*/ABPermissionsImportBuilder.config.bat
+packages/Ext/*/ABPermissionsImporter.bat
+packages/Ext/*/ABPermissionsImporter.config.bat
