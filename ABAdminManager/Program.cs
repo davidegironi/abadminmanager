@@ -35,6 +35,7 @@ namespace AB.AdminManager
                 entryFormType = typeof(FormMain),
                 entryFormParameters = null,
                 displaySplashScreen = true,
+                isEditingBlockEnabled = true,
                 isStackTracerEnabled = true,
                 isStackTracerSenderEnabled = true,
                 stackTracerSenderMail = "support@aviobrain.com",
