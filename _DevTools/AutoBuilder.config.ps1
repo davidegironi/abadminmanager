@@ -4,12 +4,11 @@ $solutionName = "ABAdminManager"
 
 #set version
 $versionMajor = "1"
-$versionMinor = "0"
+$versionMinor = "2"
 $versionBuild = GetVersionBuild
-$versionRevision = "62"
+$versionRevision = "0"
 #build version number
-$assemblyVersion = GetVersion $versionMajor $versionMinor $versionBuild $versionRevision
-$fileVersion = $assemblyVersion
+$version = GetVersion $versionMajor $versionMinor $versionBuild $versionRevision
 
 #base folder for of the solution
 $baseDir  = Resolve-Path .\..\
@@ -44,11 +43,24 @@ $builds = @(
 		#unit tests to run
 		Tests = @();
 		#commands to run before packaging of the release source
-		ReleaseSrcCmd = @();
+		ReleaseSrcCmd = @(
+			@{
+				Cmd = ".\dbsql-backuptsql.bat Src"
+			},
+			@{
+				Cmd = ".\dbsql-backupsqlschema.bat Src"
+			}
+		);
 		#commands to run before packaging of the release source
 		ReleaseBinCmd = @(
 			@{
 				Cmd = ".\copylicense.bat"
+			},
+			@{
+				Cmd = ".\dbsql-backuptsql.bat Bin"
+			},
+			@{
+				Cmd = ".\dbsql-backupsqlschema.bat Bin"
 			}
 		);
 	};

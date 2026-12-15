@@ -37,6 +37,7 @@
             this.groupsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.lDAPUsersToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.passUsersToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.permissionsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.permissionsToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
@@ -59,7 +60,6 @@
             this.closeAllToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.passUsersToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip_main.SuspendLayout();
             this.menuStrip_main.SuspendLayout();
             this.SuspendLayout();
@@ -113,28 +113,35 @@
             // usersToolStripMenuItem
             // 
             this.usersToolStripMenuItem.Name = "usersToolStripMenuItem";
-            this.usersToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
+            this.usersToolStripMenuItem.Size = new System.Drawing.Size(134, 22);
             this.usersToolStripMenuItem.Text = "Users";
             this.usersToolStripMenuItem.Click += new System.EventHandler(this.usersToolStripMenuItem_Click);
             // 
             // groupsToolStripMenuItem
             // 
             this.groupsToolStripMenuItem.Name = "groupsToolStripMenuItem";
-            this.groupsToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
+            this.groupsToolStripMenuItem.Size = new System.Drawing.Size(134, 22);
             this.groupsToolStripMenuItem.Text = "Groups";
             this.groupsToolStripMenuItem.Click += new System.EventHandler(this.groupsToolStripMenuItem_Click);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(149, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(131, 6);
             // 
             // lDAPUsersToolStripMenuItem
             // 
             this.lDAPUsersToolStripMenuItem.Name = "lDAPUsersToolStripMenuItem";
-            this.lDAPUsersToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
+            this.lDAPUsersToolStripMenuItem.Size = new System.Drawing.Size(134, 22);
             this.lDAPUsersToolStripMenuItem.Text = "LDAP Users";
             this.lDAPUsersToolStripMenuItem.Click += new System.EventHandler(this.lDAPUsersToolStripMenuItem_Click);
+            // 
+            // passUsersToolStripMenuItem
+            // 
+            this.passUsersToolStripMenuItem.Name = "passUsersToolStripMenuItem";
+            this.passUsersToolStripMenuItem.Size = new System.Drawing.Size(134, 22);
+            this.passUsersToolStripMenuItem.Text = "Pass Users";
+            this.passUsersToolStripMenuItem.Click += new System.EventHandler(this.passUsersToolStripMenuItem_Click);
             // 
             // permissionsToolStripMenuItem
             // 
@@ -287,7 +294,7 @@
             // exitToolStripMenuItem
             // 
             this.exitToolStripMenuItem.Name = "exitToolStripMenuItem";
-            this.exitToolStripMenuItem.Size = new System.Drawing.Size(37, 20);
+            this.exitToolStripMenuItem.Size = new System.Drawing.Size(38, 20);
             this.exitToolStripMenuItem.Text = "Exit";
             this.exitToolStripMenuItem.Click += new System.EventHandler(this.exitToolStripMenuItem_Click);
             // 
@@ -297,13 +304,6 @@
             this.aboutToolStripMenuItem.Size = new System.Drawing.Size(52, 20);
             this.aboutToolStripMenuItem.Text = "About";
             this.aboutToolStripMenuItem.Click += new System.EventHandler(this.aboutToolStripMenuItem_Click);
-            // 
-            // passUsersToolStripMenuItem
-            // 
-            this.passUsersToolStripMenuItem.Name = "passUsersToolStripMenuItem";
-            this.passUsersToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
-            this.passUsersToolStripMenuItem.Text = "Pass Users";
-            this.passUsersToolStripMenuItem.Click += new System.EventHandler(this.passUsersToolStripMenuItem_Click);
             // 
             // FormMain
             // 
