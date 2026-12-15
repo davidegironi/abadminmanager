@@ -86,11 +86,13 @@
       <HintPath Condition="'$(TargetFramework)' != 'net472'">..\packages\AvioBrainBinaries\$(TargetFramework)\ABUsersPermissionsLDAPManager.dll</HintPath>
       <SpecificVersion>False</SpecificVersion>
     </Reference>
-    <Reference Include="System.configuration" Condition="'$(TargetFramework)' == 'net472'" />
-    <Reference Include="System.Data.DataSetExtensions" Condition="'$(TargetFramework)' == 'net472'" />
-    <Reference Include="Microsoft.CSharp" Condition="'$(TargetFramework)' == 'net472'" />
-    <Reference Include="System.Deployment" Condition="'$(TargetFramework)' == 'net472'" />
-    <Reference Include="System.Windows.Forms" Condition="'$(TargetFramework)' == 'net472'" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Windows.Forms" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="AvioBrain.UIGHF" Version="1.3.32309.1" />
@@ -111,11 +113,19 @@
     <PackageReference Include="DG.AdvancedDataGridView" Version="1.2.32219.20" />
     <PackageReference Include="EntityFramework" Version="6.5.2" />
     <PackageReference Include="GetOpts.NET" Version="1.3.0" />
-    <PackageReference Include="MongoDB.Libmongocrypt" Version="1.12.0" Condition="'$(TargetFramework)' == 'net472' or '$(TargetFramework)' == 'netcoreapp3.1'" />
-    <PackageReference Include="System.Resources.Extensions" Version="5.0.0" Condition="'$(TargetFramework)' == 'netcoreapp3.1'" />
-    <PackageReference Include="System.Resources.Extensions" Version="8.0.0" Condition="'$(TargetFramework)' != 'netcoreapp3.1'" />
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="6.0.1" Condition="'$(TargetFramework)' == 'netcoreapp3.1'" />
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" Condition="'$(TargetFramework)' == 'net8.0-windows'" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472' or '$(TargetFramework)' == 'netcoreapp3.1'">
+    <PackageReference Include="MongoDB.Libmongocrypt" Version="1.12.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp3.1'">
+    <PackageReference Include="System.Resources.Extensions" Version="5.0.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="6.0.1" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net472' or '$(TargetFramework)' == 'net8.0-windows'">
+    <PackageReference Include="System.Resources.Extensions" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net8.0-windows'">
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Resources\Images\ico_amrgui.ico" />
