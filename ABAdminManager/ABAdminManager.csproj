@@ -7,9 +7,9 @@
     <OutputType>WinExe</OutputType>
     <AssemblyTitle>ABAdminManager</AssemblyTitle>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
-    <Version>1.1.30307.0</Version>
-    <AssemblyVersion>1.1.30307.0</AssemblyVersion>
-    <FileVersion>1.1.30307.0</FileVersion>
+    <Version>1.2.32415.0</Version>
+    <AssemblyVersion>1.2.32415.0</AssemblyVersion>
+    <FileVersion>1.2.32415.0</FileVersion>
     <Title>AB Admin Manager</Title>
     <Product>AB Admin Manager</Product>
     <Authors>Davide Gironi</Authors>
