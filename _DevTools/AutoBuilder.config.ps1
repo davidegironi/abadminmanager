@@ -56,6 +56,9 @@ $builds = @(
 			@{
 				Cmd = "..\Stage-AvioBrainBinaries.bat"
 			},
+            @{
+				Cmd = ".\updatepackages-aviobrain.bat"
+			},
 			@{
 				Cmd = ".\copylicense.bat"
 			},
