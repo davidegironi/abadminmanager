@@ -1,7 +1,7 @@
 About
 ===
 
-**ABAdminManager** collects all the software to manage AB framework.
+**ABAdminManager** is a Windows Forms application that brings AvioBrain framework administration tools together in one interface.
 
 ## Development
 
