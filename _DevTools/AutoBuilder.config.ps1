@@ -52,12 +52,15 @@ $builds = @(
 			}
 		);
 		#commands to run before packaging of the release source
-        ReleaseBinCmd = @(
+		ReleaseBinCmd = @(
 			@{
 				Cmd = "..\Stage-AvioBrainBinaries.bat"
 			},
-            @{
-				Cmd = ".\updatepackages-aviobrain.bat"
+			@{
+				Cmd = ".\packagesupdate-aviobrain.bat"
+			},
+			@{
+				Cmd = ".\license-generatethirdparty.bat"
 			},
 			@{
 				Cmd = ".\copylicense.bat"

@@ -32,7 +32,8 @@ foreach ($project in $projects) {
 }
 
 if ($updates.Count -eq 0) {
-    throw "No AvioBrain.* PackageReference entries found under '$solutionRoot'."
+    Write-Host "No AvioBrain.* PackageReference entries found under '$solutionRoot'. Nothing to update."
+    return
 }
 
 Push-Location $solutionRoot

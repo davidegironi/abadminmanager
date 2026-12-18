@@ -7,9 +7,9 @@
     <OutputType>WinExe</OutputType>
     <AssemblyTitle>ABAdminManager</AssemblyTitle>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
-    <Version>1.2.32417.0</Version>
-    <AssemblyVersion>1.2.32417.0</AssemblyVersion>
-    <FileVersion>1.2.32417.0</FileVersion>
+    <Version>1.2.32418.0</Version>
+    <AssemblyVersion>1.2.32418.0</AssemblyVersion>
+    <FileVersion>1.2.32418.0</FileVersion>
     <Title>AB Admin Manager</Title>
     <Product>AB Admin Manager</Product>
     <Authors>Davide Gironi</Authors>
@@ -95,21 +95,21 @@
     <Reference Include="System.Windows.Forms" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AvioBrain.UIGHF" Version="1.3.32309.1" />
-    <PackageReference Include="AvioBrain.UserLoginInterface" Version="1.3.32309.1" />
-    <PackageReference Include="AvioBrain.UserLoginFaker" Version="1.3.32309.1" />
-    <PackageReference Include="AvioBrain.License" Version="1.2.32306.1" />
-    <PackageReference Include="AvioBrain.LinqDataModel" Version="1.2.32305.1" />
-    <PackageReference Include="AvioBrain.PermissionsModel" Version="1.3.32414.1" />
-    <PackageReference Include="AvioBrain.PermissionsUI" Version="1.3.32414.1" />
-    <PackageReference Include="AvioBrain.SettingsModel" Version="1.2.32415" />
-    <PackageReference Include="AvioBrain.UsersGroupsModel" Version="1.3.32325.1" />
-    <PackageReference Include="AvioBrain.UsersPassModel" Version="1.2.32409.1" />
-    <PackageReference Include="AvioBrain.UsersPermissionsLDAPModel" Version="1.3.32415" />
-    <PackageReference Include="AvioBrain.UsersGroupsModelExtCall_PM1" Version="1.2.32415.1" />
-    <PackageReference Include="AvioBrain.UsersGroupsModelExtCall_SM1" Version="1.2.32415.1" />
-    <PackageReference Include="AvioBrain.UsersGroupsModelExtCall_UPLDAPM1" Version="1.2.32415.1" />
-    <PackageReference Include="AvioBrain.UsersGroupsModelExtCall_UPM1" Version="1.2.32415.1" />
+    <PackageReference Include="AvioBrain.UIGHF" Version="1.3.32418.1" />
+    <PackageReference Include="AvioBrain.UserLoginInterface" Version="1.3.32417.1" />
+    <PackageReference Include="AvioBrain.UserLoginFaker" Version="1.3.32417.1" />
+    <PackageReference Include="AvioBrain.License" Version="1.2.32417.1" />
+    <PackageReference Include="AvioBrain.LinqDataModel" Version="1.2.32417.1" />
+    <PackageReference Include="AvioBrain.PermissionsModel" Version="1.3.32418.1" />
+    <PackageReference Include="AvioBrain.PermissionsUI" Version="1.3.32418.1" />
+    <PackageReference Include="AvioBrain.SettingsModel" Version="1.2.32418" />
+    <PackageReference Include="AvioBrain.UsersGroupsModel" Version="1.3.32418.1" />
+    <PackageReference Include="AvioBrain.UsersPassModel" Version="1.2.32418.1" />
+    <PackageReference Include="AvioBrain.UsersPermissionsLDAPModel" Version="1.3.32418" />
+    <PackageReference Include="AvioBrain.UsersGroupsModelExtCall_PM1" Version="1.2.32418.1" />
+    <PackageReference Include="AvioBrain.UsersGroupsModelExtCall_SM1" Version="1.2.32418.1" />
+    <PackageReference Include="AvioBrain.UsersGroupsModelExtCall_UPLDAPM1" Version="1.2.32418.1" />
+    <PackageReference Include="AvioBrain.UsersGroupsModelExtCall_UPM1" Version="1.2.32418.1" />
     <PackageReference Include="DG.AdvancedDataGridView" Version="1.2.32219.20" />
     <PackageReference Include="EntityFramework" Version="6.5.2" />
     <PackageReference Include="GetOpts.NET" Version="1.3.0" />
@@ -125,7 +125,7 @@
     <PackageReference Include="System.Resources.Extensions" Version="8.0.0" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net8.0-windows'">
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.1" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Resources\Images\ico_amrgui.ico" />
