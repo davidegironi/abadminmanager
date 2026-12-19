@@ -13,9 +13,9 @@ Package inventory fallback: restored project.assets.json was used for ABAdminMan
 | AssemblyLoader | 1.2.7 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | AvioBrain.DataConcurrencyHelper | 1.2.32306.1 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.DataLoggedModel | 1.2.32305.1 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.DataModel | 1.2.32305.1 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.License | 1.2.32417.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LinqDataModel | 1.2.32417.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.DataModel | 1.2.32417.1 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.License | 1.2.32418.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LinqDataModel | 1.2.32418.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.LoggerEvents | 1.2.32305.3 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.LoggerSQL | 1.2.32305.3 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.LoggerSQLEntity | 1.2.32305.3 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
@@ -26,8 +26,8 @@ Package inventory fallback: restored project.assets.json was used for ABAdminMan
 | AvioBrain.SettingsClient | 1.2.32306.1 | Transitive | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.SettingsModel | 1.2.32418 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.UIGHF | 1.3.32418.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginFaker | 1.3.32417.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginInterface | 1.3.32417.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginFaker | 1.3.32418.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginInterface | 1.3.32418.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.UsersGroupsModel | 1.3.32418.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.UsersGroupsModelExtCall_PM1 | 1.2.32418.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.UsersGroupsModelExtCall_SM1 | 1.2.32418.1 | Direct | .NETCoreApp,Version=v3.1, .NETFramework,Version=v4.7.2, net8.0-windows7.0 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
@@ -127,11 +127,11 @@ Package inventory fallback: restored project.assets.json was used for ABAdminMan
 | System.Collections.Immutable | 5.0.0 | Transitive | .NETCoreApp,Version=v3.1 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | System.ComponentModel.Annotations | 5.0.0 | Transitive | .NETCoreApp,Version=v3.1, net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | System.Configuration.ConfigurationManager | 6.0.1 | Direct | .NETCoreApp,Version=v3.1 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
-| System.Configuration.ConfigurationManager | 8.0.0 | Direct | net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
+| System.Configuration.ConfigurationManager | 8.0.1 | Direct | net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | System.Data.SqlClient | 4.8.6 | Transitive | .NETCoreApp,Version=v3.1, net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | System.Diagnostics.DiagnosticSource | 5.0.0 | Transitive | .NETCoreApp,Version=v3.1 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | System.Diagnostics.DiagnosticSource | 6.0.1 | Transitive | net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
-| System.Diagnostics.EventLog | 8.0.0 | Transitive | net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
+| System.Diagnostics.EventLog | 8.0.1 | Transitive | net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | System.Drawing.Common | 6.0.0 | Transitive | .NETCoreApp,Version=v3.1 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | System.Drawing.Common | 8.0.0 | Transitive | net8.0-windows7.0 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
 | System.Formats.Asn1 | 6.0.0 | Transitive | .NETCoreApp,Version=v3.1 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |

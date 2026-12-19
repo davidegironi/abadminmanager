@@ -96,10 +96,10 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="AvioBrain.UIGHF" Version="1.3.32418.1" />
-    <PackageReference Include="AvioBrain.UserLoginInterface" Version="1.3.32417.1" />
-    <PackageReference Include="AvioBrain.UserLoginFaker" Version="1.3.32417.1" />
-    <PackageReference Include="AvioBrain.License" Version="1.2.32417.1" />
-    <PackageReference Include="AvioBrain.LinqDataModel" Version="1.2.32417.1" />
+    <PackageReference Include="AvioBrain.UserLoginInterface" Version="1.3.32418.1" />
+    <PackageReference Include="AvioBrain.UserLoginFaker" Version="1.3.32418.1" />
+    <PackageReference Include="AvioBrain.License" Version="1.2.32418.1" />
+    <PackageReference Include="AvioBrain.LinqDataModel" Version="1.2.32418.1" />
     <PackageReference Include="AvioBrain.PermissionsModel" Version="1.3.32418.1" />
     <PackageReference Include="AvioBrain.PermissionsUI" Version="1.3.32418.1" />
     <PackageReference Include="AvioBrain.SettingsModel" Version="1.2.32418" />
