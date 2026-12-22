@@ -10,30 +10,30 @@ Projects scanned: 1. Package/version entries: 168.
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
 | AssemblyLoader | 1.2.7 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
-| AvioBrain.DataConcurrencyHelper | 1.2.32419.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.DataLoggedModel | 1.2.32419.2 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.DataModel | 1.2.32419.2 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.License | 1.2.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LinqDataModel | 1.2.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LoggerEvents | 1.2.32419.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LoggerSQL | 1.2.32419.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LoggerSQLEntity | 1.2.32419.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LoggerSQLEntityUI | 1.2.32419.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.PermissionsClient | 1.3.32419.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.PermissionsModel | 1.3.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.PermissionsUI | 1.3.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.SettingsClient | 1.2.32419.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.SettingsModel | 1.2.32420 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UIGHF | 1.3.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginFaker | 1.3.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginInterface | 1.3.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UsersGroupsModel | 1.3.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UsersGroupsModelExtCall_PM1 | 1.2.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UsersGroupsModelExtCall_SM1 | 1.2.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UsersGroupsModelExtCall_UPLDAPM1 | 1.2.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UsersGroupsModelExtCall_UPM1 | 1.2.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UsersPassModel | 1.2.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UsersPermissionsLDAPModel | 1.3.32420 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.DataConcurrencyHelper | 1.2.32420.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.DataLoggedModel | 1.2.32420.2 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.DataModel | 1.2.32420.2 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.License | 1.2.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LinqDataModel | 1.2.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LoggerEvents | 1.2.32420.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LoggerSQL | 1.2.32420.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LoggerSQLEntity | 1.2.32420.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LoggerSQLEntityUI | 1.2.32420.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.PermissionsClient | 1.3.32420.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.PermissionsModel | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.PermissionsUI | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.SettingsClient | 1.2.32420.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.SettingsModel | 1.2.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UIGHF | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginFaker | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginInterface | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UsersGroupsModel | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UsersGroupsModelExtCall_PM1 | 1.2.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UsersGroupsModelExtCall_SM1 | 1.2.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UsersGroupsModelExtCall_UPLDAPM1 | 1.2.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UsersGroupsModelExtCall_UPM1 | 1.2.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UsersPassModel | 1.2.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UsersPermissionsLDAPModel | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABAdminManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AWSSDK.Core | 3.7.100.14 | Transitive | net472, netcoreapp3.1 | ABAdminManager.csproj | http://aws.amazon.com/apache2.0/ | URL only; manual review required |
 | AWSSDK.SecurityToken | 3.7.100.14 | Transitive | net472, netcoreapp3.1 | ABAdminManager.csproj | http://aws.amazon.com/apache2.0/ | URL only; manual review required |
 | Azure.Core | 1.38.0 | Transitive | net8.0-windows | ABAdminManager.csproj | MIT | NuGet expression; verify package terms |
